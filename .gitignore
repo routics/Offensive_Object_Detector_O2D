@@ -1,0 +1,5 @@
+raw_data
+train_test_val_data
+utils/__pycache__
+__pycache__
+.env
